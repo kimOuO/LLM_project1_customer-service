@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.venv/
+venv/
+.env
+*.sqlite
+*.db
+.idea/
+.vscode/
+
+# Generated per-customer memory mirrors (MySQL is source of truth)
+data/memory/*.md
+!data/memory/.gitkeep
